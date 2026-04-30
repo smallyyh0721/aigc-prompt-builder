@@ -5,9 +5,13 @@ Desktop-first AIGC prompt builder for short videos. The app downloads or accepts
 This program can help users to generate your own versions from Tiktok/Redbook videos.
 
 Workflow :
+
 Copy links from Tiktok/Redbook
+
 i.g : 
+
 https://www.xiaohongshu.com/explore/69e89370000000002200d23f?xsec_token=ABrfxC4kgh_fEv7HVVo6mCPdqK7fW4dy2OIgAdtByoer8=&xsec_source=pc_feed
+
 https://www.tiktok.com/@al0nelyy/video/7616365026697399574?is_from_webapp=1&sender_device=pc
 
 Then the program will download the video and make segments for the video, generate prompts for each segments for Veo3/Grok to generate the similary video with your own 
