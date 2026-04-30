@@ -1,5 +1,5 @@
 # Segment-first AIGC Prompt Builder
 
-English documentation is maintained in [README.md](README.md) for now.
+中文文档见 [README.md](README.md)。
 
-This file is kept as a compatibility pointer for older links.
+English documentation can be added later. This file is kept as a compatibility pointer for older links.
