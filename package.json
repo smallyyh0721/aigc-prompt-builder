@@ -1,0 +1,59 @@
+{
+  "name": "aigc-prompt-builder",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "desktop:copy": "node scripts/copy-standalone-assets.cjs",
+    "desktop:build": "node scripts/clean-dist.cjs && npm run build && npm run desktop:copy",
+    "desktop:dev": "npm run desktop:build && electron .",
+    "dist:win": "npm run dist:win:fast",
+    "dist:win:fast": "npm run desktop:build && electron-builder --dir --publish never",
+    "dist:win:portable": "npm run desktop:build && electron-builder --win portable --publish never",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^16.2.4",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "youtube-dl-exec": "^3.1.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "electron": "^41.3.0",
+    "electron-builder": "^26.8.1",
+    "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "postcss": "^8.5.10"
+  },
+  "build": {
+    "appId": "com.promptcommit.frameextractor",
+    "productName": "AIGC Prompt Builder",
+    "asar": false,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "electron/**/*",
+      ".next/standalone/**/*",
+      "package.json",
+      "!node_modules/**/*"
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        "portable"
+      ]
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-win.exe"
+    }
+  }
+}

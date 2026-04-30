@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Next.js / build output
+.next/
+out/
+dist/
+tsconfig.tsbuildinfo
+
+# Local runtime data and generated jobs
+runtime/
+tasks/
+outputs/
+docs/
+*.log
+debug.log
+settings.json
+secrets.json
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Packaged media binaries. Use scripts/setup-vendor.ps1 instead.
+vendor/bin/*.exe
+vendor/bin/*.dll
+vendor/bin/*.zip
+vendor/bin/*.7z
+
+# User-provided or generated media artifacts
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.jpg
+*.jpeg
+*.png
+*.gif
+!example/.gitkeep
+
+# Local app/browser tooling
+.playwright-mcp/
+coverage/
+playwright-report/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
